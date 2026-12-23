@@ -1,0 +1,23 @@
+{
+  "version": "0.1",
+  "minEngineVersion": "1.26.70",
+  "authors": [
+    "BizCub"
+  ],
+  "githubRepository": "BizCub/more-xp-more-health-bedrock",
+  "curseforgeProjectId": null,
+  "dependencies": {
+    "@minecraft/server": "2.1.0"
+  },
+  "behavior": {
+    "uuid": "5dd70123-8f7f-464e-b408-00533800f06c",
+    "modules": [
+      {
+        "type": "script",
+        "language": "javascript",
+        "uuid": "ab89781b-00ce-4c9b-be00-c2ac54ebf0b4",
+        "entry": "scripts/main.js"
+      }
+    ]
+  }
+}
