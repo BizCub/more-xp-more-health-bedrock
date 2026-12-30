@@ -1,11 +1,11 @@
 {
-  "version": "0.1",
+  "version": "1.0",
   "minEngineVersion": "1.26.70",
   "authors": [
     "BizCub"
   ],
   "githubRepository": "BizCub/more-xp-more-health-bedrock",
-  "curseforgeProjectId": null,
+  "curseforgeProjectId": 1919982,
   "dependencies": {
     "@minecraft/server": "2.1.0"
   },
